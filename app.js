@@ -1,7 +1,7 @@
 const express = require("express")
 const cors = require("cors")
 const jwt = require("jwt-simple")
-const Song = require("./models/song")
+const Song = require("./models/songs")
 const User = require("./models/users")
 const bcrypt = require("bcryptjs")
 
