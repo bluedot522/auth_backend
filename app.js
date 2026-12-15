@@ -181,3 +181,9 @@ router.get("/user/playlist/:id", async(req,res) =>{
 })
 
 app.use("/api",router)
+
+const PORT = process.env.PORT || 3000
+
+app.listen(PORT, () =>{
+    console.log("Listening")
+})
